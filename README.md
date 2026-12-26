@@ -38,6 +38,13 @@ The dataset used for the project, sourced from Kaggle, contains over 8,000 recip
 ![Chatbot Screenshot 3](https://github.com/youssef5haaban/MealMaster-A-Recipe-Bot-Recommendation-System/assets/83844687/aae7b4f1-9d9a-4f4d-8b8c-c5895903e49f)
 
 
+## Contributors
+
+- Youssef Shaaban
+- Ahmed Osama ([@FrozenWanderer](https://github.com/FrozenWanderer))
+- Motaz Habib
+- Shahd Mohamed
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
